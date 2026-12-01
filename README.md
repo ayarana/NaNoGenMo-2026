@@ -1,6 +1,12 @@
 # The Longest Bus in Curitiba
 
-My project for NaNoGenMo 2026, a tribute to my hometown, Curitiba, Paraná. A bus drives through all 75 official neighborhoods of the city while the weather keeps changing, as it usually does in this city, where we joke that we get all the seasons in a single day. People get on at every stop, and nobody ever really gets off the bus.
+My project for NaNoGenMo 2026, a tribute to my hometown, Curitiba, Paraná, which is quite well known for its bus transport system. A bus drives through all 75 official neighborhoods of the city while the weather keeps changing, as it usually does in this city, where we joke that we get all the seasons in a single day. People get on at every stop, and nobody ever really gets off the bus.
+
+<div align="center">
+  <img src="image.jpg" width="600" />
+</div>
+
+This is a picture of a bus passing by Praça do Japão.
 
 The result is in [`output/bus.md`](output/bus.md), about 51,000 words long.
 
