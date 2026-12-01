@@ -1,0 +1,3 @@
+This is the data behind the bus route. The 75 official neighborhoods of Curitiba, with figures from the 2022 Census by IBGE (the Brazilian statistics institute), grouped by neighborhood.
+
+The file is `curitiba_bairros_ibge2022.csv`, separated by semicolons and with decimal commas, as is usual in Brazil. `NM_BAIRRO` is the neighborhood name, `AREA_KM2` is its area, and `v0001` is its population, which is the only number `bus.py` actually uses, to decide how many passengers get on at each stop. The other `v000x` columns are other census counts that came along with the file and are kept as they were, even though the script ignores them.
